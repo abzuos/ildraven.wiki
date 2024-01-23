@@ -1,0 +1,1 @@
+Bienvenue sur le Site officiel de Ildraven ! Vous allez pouvoir retrouver ici toutes les informations nécessaires concernant les personnages, le Lore ou bien les cartes de ce vaste monde ! Bonne lecture à vous !  
